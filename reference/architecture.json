@@ -1,0 +1,66 @@
+{
+  "model_name": "RepVIT-M1.5",
+  "total_params": 7302796,
+  "stages": [
+    {
+      "name": "stem",
+      "channels": [
+        3,
+        28,
+        56
+      ],
+      "spatial": [
+        224,
+        112,
+        56
+      ]
+    },
+    {
+      "name": "stage0",
+      "channels": 56,
+      "spatial": 56,
+      "blocks": 2,
+      "se_blocks": [
+        0
+      ]
+    },
+    {
+      "name": "stage1",
+      "channels": 112,
+      "spatial": 28,
+      "blocks": 2,
+      "se_blocks": [
+        0
+      ]
+    },
+    {
+      "name": "stage2",
+      "channels": 224,
+      "spatial": 14,
+      "blocks": 14,
+      "se_blocks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "name": "stage3",
+      "channels": 448,
+      "spatial": 7,
+      "blocks": 2,
+      "se_blocks": [
+        0
+      ]
+    }
+  ],
+  "head": {
+    "type": "dual_head_avg",
+    "in_features": 448,
+    "out_features": 1000
+  }
+}

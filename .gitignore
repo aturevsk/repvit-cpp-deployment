@@ -1,0 +1,22 @@
+# Binaries
+*.o
+*.exe
+manual_cpp/repvit_manual
+manual_cpp/build/
+
+# Weight files (too large for git)
+weights/*.bin
+matlab_coder/codegen/largeDnnConstants*.bin
+matlab_coder/codegen/repvit_matlab
+
+# MATLAB temp
+matlab_coder/*.mat
+matlab_coder/*.onnx
+matlab_coder/*.onnx.data
+matlab_coder/codegen/html/
+
+# Reference binaries (regenerable)
+reference/*.bin
+
+# OS
+.DS_Store

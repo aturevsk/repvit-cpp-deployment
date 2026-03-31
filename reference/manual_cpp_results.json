@@ -1,0 +1,14 @@
+{
+  "mean_ms": 321.90,
+  "median_ms": 318.87,
+  "min_ms": 313.18,
+  "max_ms": 364.48,
+  "p95_ms": 351.07,
+  "fps": 3.1,
+  "max_abs_error": 3.054476e-02,
+  "mean_abs_error": 7.041690e-03,
+  "load_time_ms": 61.6,
+  "top5": [977, 885, 911, 533, 111],
+  "warmup_runs": 3,
+  "bench_runs": 50
+}
